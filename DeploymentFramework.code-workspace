@@ -1,31 +1,35 @@
 {
 	"folders": [
 		{
-			"path": "vscode-extension"
+			"name": "VS Code Extension",
+			"path": "src/vscode-extension"
 		},
 		{
-			"path": "cmdlets"
-		},
-		{
-			"path": "Library"
+			"name": "PowerShell Cmdlets",
+			"path": "src/cmdlets"
 		},
 		{
 			"name": "DevContainer (build)",
 			"path": "devcontainer"
 		},
 		{
+			"name": "Examples",
 			"path": "Examples"
 		},
 		{
-			"path": "Test"
+			"name": "Documentation",
+			"path": "docs"
+		},
+		{
+			"path": "../../Daimler Truck/DTFS/DTFS-discovery"
 		}
 	],
 	"settings": {
-		"typescript.tsdk": "./node_modules/typescript/lib",
+		"typescript.tsdk": "./src/vscode-extension/node_modules/typescript/lib",
 		"typescript.tsc.autoDetect": "off",
-		"powershell.cwd": "cmdlets",
+		"powershell.cwd": "${workspaceFolder:PowerShell Cmdlets}",
 		"jest.disabledWorkspaceFolders": [
-			"cmdlets"
+			"PowerShell Cmdlets"
 		]
 	},
 	"extensions": {
